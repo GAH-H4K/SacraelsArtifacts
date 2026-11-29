@@ -85,11 +85,6 @@ public class GameManager : MonoBehaviour
 
     public void BackOnSave()
     {
-        Debug.Log("Cena salva: " + SaveScene);
-
-        Debug.Log("Posição salva: " + SavePos);
-
-        Debug.Log("BACK ON SAVE FOI CHAMADO");
 
         GameObject player = GameObject.FindWithTag("Player");
         
