@@ -18,6 +18,8 @@ public class GameManager : MonoBehaviour
 
     public bool ColectedThirdArtifact;
 
+    public bool ColectedNecklace;
+
     public SavePoint savePointScript;
 
     public Transform SaveTransform;
@@ -34,6 +36,8 @@ public class GameManager : MonoBehaviour
         ColectedSecondArtifact = false;
 
         ColectedFirstArtifact = false;
+
+        ColectedNecklace = false; 
 
 
         UnlockedHeal = false;

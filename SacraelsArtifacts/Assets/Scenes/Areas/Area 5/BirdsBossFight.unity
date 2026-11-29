@@ -1912,8 +1912,8 @@ GameObject:
   - component: {fileID: 627902825}
   - component: {fileID: 627902824}
   - component: {fileID: 627902823}
-  m_Layer: 0
-  m_Name: Acid
+  m_Layer: 6
+  m_Name: KilliingThingy
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -2045,7 +2045,7 @@ Transform:
   m_GameObject: {fileID: 627902822}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 237.9, y: -40.1, z: -23.68}
+  m_LocalPosition: {x: 237.9, y: -43.35, z: -23.68}
   m_LocalScale: {x: 34.888386, y: 2.7855, z: 2.7855}
   m_ConstrainProportionsScale: 0
   m_Children: []

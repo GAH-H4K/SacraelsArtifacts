@@ -16216,7 +16216,7 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1310846770}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: -113.6, y: -20.090511, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
@@ -16945,6 +16945,7 @@ MonoBehaviour:
   ColectedFirstArtifact: 0
   ColectedSecondArtifact: 0
   ColectedThirdArtifact: 0
+  ColectedNecklace: 0
   savePointScript: {fileID: 0}
   SaveTransform: {fileID: 0}
   playerTransform: {fileID: 0}
@@ -26999,9 +27000,9 @@ SceneRoots:
   - {fileID: 103525102}
   - {fileID: 392968175}
   - {fileID: 1033693065}
-  - {fileID: 1400428562}
   - {fileID: 763154757}
-  - {fileID: 1310846776}
   - {fileID: 1622118475}
   - {fileID: 2012071499}
   - {fileID: 150904640}
+  - {fileID: 1310846776}
+  - {fileID: 1400428562}

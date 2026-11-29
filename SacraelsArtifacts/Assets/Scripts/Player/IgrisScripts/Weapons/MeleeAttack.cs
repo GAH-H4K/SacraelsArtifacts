@@ -56,13 +56,16 @@ public class MeleeAttack : MonoBehaviour
     }
     IEnumerator AttackCombo1()
     {
-        animator.SetTrigger("Attack2");
+        if (!CanCombo1)
+        {
+            animator.SetTrigger("Attack2");
 
-        CanCombo2 = true;
+            CanCombo2 = true;
 
-        yield return new WaitForSeconds(0.3f);
+            yield return new WaitForSeconds(0.3f);
 
-        CanCombo2 = false;
+            CanCombo2 = false;
+        }
     }
     private void AttackCombo2()
     {

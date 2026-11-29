@@ -45,6 +45,7 @@ public class playerHealth : MonoBehaviour
 
         if (health <= 0)
         {
+            Debug.Log("morreu de bolas");
             Die();
         }
         else
@@ -96,8 +97,9 @@ public class playerHealth : MonoBehaviour
 
     }
 
-    public void Die()
+    private void Die()
     {
+       
         _playerMovement.enabled = false;
 
         rb.linearVelocity = Vector2.zero;

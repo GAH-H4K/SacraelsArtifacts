@@ -16,7 +16,9 @@ public class Acid : MonoBehaviour
     {
         if (player != null)
         {
-            player.Die();
+            Vector2 knockbackDirection = (collision.transform.position - transform.position).normalized;
+            float knockbackForce = 5f;
+            player.TakeDamage(20, knockbackDirection, knockbackForce);
         }
     }
 

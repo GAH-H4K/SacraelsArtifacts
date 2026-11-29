@@ -18,30 +18,27 @@ public class Necklace : MonoBehaviour
             gameManagerScript = gameManagerObject.GetComponent<GameManager>();
         }
 
-        if (gameManagerScript.ColectedFirstArtifact == true)
+        if (gameManagerScript.ColectedNecklace == true)
         {
             Destroy(gameObject);
         }
     }
     void Update()
     {
-        if (CanCollect == true)
-        {
-            VerifyCollect();
-        }
-    }
-
-    public void VerifyCollect()
-    {
-        if (Input.GetKeyDown(KeyCode.E))
+        if (Input.GetKeyDown(KeyCode.E) && CanCollect == true)
         {
             Collect();
         }
     }
 
+   
+            
+      
+
     public void Collect()
     {
-        gameManagerScript.ColectedFirstArtifact = true;
+        gameManagerScript.ColectedNecklace = true;
+
         Destroy(gameObject);
     }
 

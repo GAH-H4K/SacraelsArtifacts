@@ -464,7 +464,7 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 2768240639
+    rgba: 4292256511
   m_fontColor: {r: 1, g: 0.63529414, b: 0.83921576, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
@@ -2052,7 +2052,7 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls: []
   m_text: "Made by:\t\t\t\t\t\t\t\t\t\t\t\nArthur Gabriel - Level Design/Programmer\n&\nMatteo
-    Ramos - Environment Designer/Designer"
+    Ramos - Environment Designer/Designer\n\n\nMusic: JuanjoSound On Itch.io"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: e48d81020762c7946ac70f95631c3c78, type: 2}
   m_sharedMaterial: {fileID: 3403671416660078228, guid: e48d81020762c7946ac70f95631c3c78, type: 2}
