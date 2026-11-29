@@ -22,7 +22,7 @@ public class GameManager : MonoBehaviour
 
     public SavePoint savePointScript;
 
-    public Transform SaveTransform;
+    public Vector3 SavePos;
 
     public Transform playerTransform;
 
@@ -76,22 +76,29 @@ public class GameManager : MonoBehaviour
 
         if(spawnPointObject != null)
         {
-            savePointScript = spawnPointObject.GetComponent<SavePoint>();
-        }
+           
+                savePointScript = spawnPointObject.GetComponent<SavePoint>();
 
-        savePointScript.SavePointScene = scene.name;
+                savePointScript.SavePointScene = scene.name;
+        }
     }
 
     public void BackOnSave()
     {
+        Debug.Log("Cena salva: " + SaveScene);
+
+        Debug.Log("Posição salva: " + SavePos);
+
+        Debug.Log("BACK ON SAVE FOI CHAMADO");
+
         GameObject player = GameObject.FindWithTag("Player");
         
         if(player != null)
         {
             playerTransform = player.GetComponent<Transform>();
         }
-
-        playerTransform.position = SaveTransform.position;
+        
+        playerTransform.position = SavePos;
 
         SceneManager.LoadScene(SaveScene); 
     }

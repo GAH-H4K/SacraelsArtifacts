@@ -61,13 +61,16 @@ public class IntroManager : MonoBehaviour
         }
         else if (currentText <= introText.Length)
         {
+
             introCanvas.SetActive(true);
 
             CanGoToNext = false;
 
             introText[currentText].SetActive(true);
 
-            yield return new WaitForSeconds(TextTime);
+            yield return null;
+
+            yield return new WaitUntil(() => Input.GetKeyDown(KeyCode.Space));
 
             introText[currentText].SetActive(false);
 

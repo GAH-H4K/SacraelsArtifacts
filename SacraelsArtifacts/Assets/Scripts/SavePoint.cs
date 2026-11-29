@@ -36,7 +36,7 @@ public class SavePoint : MonoBehaviour
 
     public void SaveSpawnPos()
     {
-        gameManagerScript.SaveTransform = SavePointTransform;
+        gameManagerScript.SavePos = SavePointTransform.position;
 
         SavePointScene = SceneManager.GetActiveScene().name;
 
